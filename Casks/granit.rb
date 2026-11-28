@@ -1,6 +1,6 @@
 cask "granit" do
-  version "0.11.0"
-  sha256 "bc3b1bcb3b2f9de2df0281e73c6fab66a680af2a686ebc3a018dba04a0bc3b55"
+  version "0.11.1"
+  sha256 "4989732ee26c5a77cb69c794765531f79f7400e2809f8fccf45f6fd8cb5939b4"
 
   url "https://github.com/LHelge/granit/releases/download/v#{version}/Granit_#{version}_aarch64.dmg",
       verified: "github.com/LHelge/granit/"
